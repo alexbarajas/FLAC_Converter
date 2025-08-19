@@ -10,13 +10,13 @@ Automatically converts FLAC files to ALAC and imports them to iTunes using XLD o
 
 ## Setup
 
-1. Update `ROOT_FOLDER` path in `flac_converter.py`
-2. Make executable: `chmod +x flac_converter.py`
+1. Update `ROOT_FOLDER` path in `main.py`
+2. Make executable: `chmod +x main.py`
 3. Set up cron job: `crontab -e`
 
 ```bash
 # Run every 10 minutes
-*/10 * * * * /usr/bin/python3 /path/to/flac_converter.py
+*/10 * * * * /usr/bin/python3 /path/to/main.py
 ```
 
 ## Requirements
@@ -29,5 +29,5 @@ Automatically converts FLAC files to ALAC and imports them to iTunes using XLD o
 
 Manual run:
 ```bash
-python3 flac_converter.py
+python3 main.py
 ```
